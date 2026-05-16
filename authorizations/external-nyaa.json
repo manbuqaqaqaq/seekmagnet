@@ -1,0 +1,26 @@
+{
+  "sourceId": "external-nyaa",
+  "sourceName": "NYAA",
+  "sourceHomepage": "https://nyaa.si",
+  "authorizationId": "AUTH-YYYY-0001",
+  "authorizedBy": "Legal entity or site operator name",
+  "authorizedContact": "copyright-or-api-contact@example.com",
+  "validFrom": "2026-06-01",
+  "validUntil": "2027-06-01",
+  "allowedAccess": "official-api-or-rss",
+  "endpointUrl": "https://nyaa.si/authorized-api-or-rss-endpoint",
+  "allowedFields": [
+    "title",
+    "sizeBytes",
+    "publishedAt",
+    "seeders",
+    "infoHash",
+    "magnetUri",
+    "sourceUrl"
+  ],
+  "cacheTtlHours": 24,
+  "rateLimit": "60/min",
+  "takedownContact": "dmca-or-copyright@example.com",
+  "rightsWarranty": false,
+  "notes": "Set rightsWarranty to true only after written authorization confirms this source may be indexed."
+}
